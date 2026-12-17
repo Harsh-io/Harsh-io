@@ -144,7 +144,6 @@ me.intro()
 - Generated **Top-3 cost-based routes** using environmental, terrain, and infrastructure penalties.
 - Implemented **Dijkstra-based routing** for optimized path generation.
 
----
 
 ### 🎙️ [EVA Speak AI Speaking Coach](https://eva-speak.vercel.app/)
 
@@ -156,7 +155,6 @@ me.intro()
 - Generates personalized **AI interview questions and feedback**.
 - Supports resume-based interview preparation and progress tracking.
 
----
 
 ## 🧪 Internship
 
@@ -167,21 +165,6 @@ me.intro()
 - Developed a **Disease Classification & Outbreak Analysis** model using historical disease and environmental data.
 - Built an end-to-end ML pipeline for **preprocessing, feature selection, model training, and prediction** using Decision Trees, Random Forests, and Neural Networks.
 - Evaluated models using **accuracy, precision, recall, and F1-score**, achieving **85%+ accuracy**.
-- 
----
-
-## 🤝 Extracurricular Activities
-
-### 🧠 AI Innovators Hub
-
-**Content Team Member | 2025 – Present**  
-Contributed to content, ideation, feature planning, and collaborative development.
-
-### 💳 Fintech Club
-
-**Event & Operations Team | 2024 – August 2025**  
-Contributed to event coordination, participant engagement, and operations.
-
 ---
 
 ## 📊 GitHub and Coding Stats
