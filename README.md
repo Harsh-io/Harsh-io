@@ -4,8 +4,6 @@
 
 <img width="100%" src="open-to-work.svg" alt="Open to work - GenAI and ML Engineer" />
 
-<img width="100%" src="achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
-
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+Multi-Agent+Systems;GENAI+%26+ML+Engineer+in+Progress;Final+Year+Student+at+VIT+Bhopal;CV+%7C+NLP+%7C+AI+AGENTS" alt="Typing SVG" />
 
 <p>
@@ -17,6 +15,8 @@
   <a href="https://x.com/HarshRajpu34981"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
+
+<img width="100%" src="achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
 
 </div>
 
