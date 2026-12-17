@@ -1,37 +1,33 @@
 <div align="center">
 
-<h1>🚀 Welcome to My GitHub</h1>
+<img width="100%" src="assets/hero.svg" alt="Harsh Patial - GenAI and ML Engineer in Progress" />
+
+<img width="100%" src="assets/open-to-work.svg" alt="Open to work - GenAI and ML Engineer" />
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+Multi-Agent+Systems;GENAI+%26+ML+Engineer+in+Progress;Final+Year+Student+at+VIT+Bhopal;CV+%7C+NLP+%7C+AI+AGENTS" alt="Typing SVG" />
 
-<p><b>Building intelligent systems while learning, solving, and shipping.</b></p>
-
 <p>
-  <a href="https://www.linkedin.com/in/harsh-patial-86b98a332/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:harsh.work211@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Harsh-io/My-Resume">
-    <img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
-  <a href="https://x.com/HarshRajpu34981">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/_harshpatial/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <br/>
-  <a href="https://codeforces.com/profile/Harsh_Patial">
-    <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  <a href="https://leetcode.com/u/HarshPatial/">
-    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
-  </a>
+  <a href="mailto:harsh.work211@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
+  <a href="https://www.linkedin.com/in/harsh-patial-86b98a332/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Harsh-io/My-Resume"><img src="https://img.shields.io/badge/RESUME-4CAF50?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://leetcode.com/u/HarshPatial/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/Harsh_Patial"><img src="https://img.shields.io/badge/CODEFORCES-445F9D?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://x.com/HarshRajpu34981"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+<img width="100%" src="assets/achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
+
 </div>
+
+---
+
+## 💼 Why Hire Me
+
+- 🤖 **I build agent systems:** a multi-agent PR reviewer with LangGraph, RAG and Tree-sitter.
+- 🛰️ **I work across domains:** geospatial routing (GeoRoute AI) and an AI speaking coach (EVA Speak).
+- 🧠 **I have applied ML experience:** AI Intern at Edunet Foundation, 85%+ model accuracy.
+- ⚔️ **I solve problems:** 800+ DSA problems across competitive programming platforms.
 
 ---
 
