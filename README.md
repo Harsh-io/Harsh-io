@@ -24,68 +24,102 @@
 
 ## 💼 Why Hire Me
 
-- 🤖 **I build agent systems:** a multi-agent PR reviewer with LangGraph, RAG and Tree-sitter.
-- 🛰️ **I work across domains:** geospatial routing (GeoRoute AI) and an AI speaking coach (EVA Speak).
-- 🧠 **I have applied ML experience:** AI Intern at Edunet Foundation, 85%+ model accuracy.
-- ⚔️ **I solve problems:** 800+ DSA problems across competitive programming platforms.
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>🎙️<br/>I build voice AI</h3>
+<p align="left"><b><a href="https://eva-speak.vercel.app/">EVA Speak</a></b>: a speaking coach with multilingual voice practice, resume-based RAG interviews and speech + vision feedback.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>🤖<br/>I build agent systems</h3>
+<p align="left"><b><a href="https://agenticdev.live">AgenticDev</a></b>: a LangGraph workflow with Planner, Coder, Validator and Reviewer agents, plus human-in-the-loop plan approval.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>🛰️<br/>I apply ML to real problems</h3>
+<p align="left"><b><a href="https://georoute-app.vercel.app">GeoRoute</a></b>: route planning from satellite imagery. AI Intern at Edunet Foundation with 85%+ model accuracy.</p>
+</td>
+</tr>
+</table>
 
----
-# 🧠 Tech Stack
-
-## 🔹 AI, LLMs & Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=graphql&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+<p align="center">
+<b>Looking for:</b> GenAI Engineer · ML Engineer · Voice &amp; Agentic AI<br/>
+<b>Based in:</b> India (IST) · <a href="mailto:harsh.work211@gmail.com">harsh.work211@gmail.com</a>
 </p>
 
-## 🔹 Computer Vision & NLP
+---
 
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/NLP-6A1B9A?style=for-the-badge&logo=probot&logoColor=white" alt="NLP" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-1565C0?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
+## 🗣️ How a Real-Time Voice Agent Works
+
+<img width="100%" src="voice-agent.svg" alt="Voice agent pipeline: user, WebRTC, voice activity detection, speech to text, LLM, text to speech, back to user" />
+
+---
+
+# 🔥 Toolbelt
+
+### 🎙️ Voice AI
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vapi-5B3FC4?style=for-the-badge" alt="Vapi" />
+  <img src="https://img.shields.io/badge/Sarvam%20AI-FF6B00?style=for-the-badge" alt="Sarvam AI" />
+  <img src="https://img.shields.io/badge/Deepgram-0B8F5A?style=for-the-badge&logo=deepgram&logoColor=white" alt="Deepgram" />
+  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" />
   <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper" />
 </p>
 
-## 🔹 Generative AI & RAG
+### 🧠 ML &amp; LLMs
 
-<p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-B8860B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge" alt="LLMs" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" />
-  <img src="https://img.shields.io/badge/FAISS-0066CC?style=for-the-badge" alt="FAISS" />
-  <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
-## 🔹 Backend, Databases & Development
+### 👁️ Computer Vision
 
-<p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
+</p>
+
+### ⚙️ Engineering
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-F09300?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/FastAPI-00A393?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/FAISS-0066CC?style=for-the-badge" alt="FAISS" />
+  <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## 🔹 Programming
-
-<p>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-F09300?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-### 🛰️ [GeoRoute AI](https://tinyurl.com/georoute-ai)
+### 🤖 [AgenticDev: Agentic AI Coding Assistant](https://agenticdev.live)
+
+**Tech Stack:** React, FastAPI, LangChain, LangGraph, Groq LLM
+
+- Turns natural-language requirements into complete application projects.
+- **Planner, Coder, Validator and Reviewer** agents handle planning, generation, validation and quality checks.
+- Human-in-the-loop plan approval, Pydantic models, session memory, conditional routing and fallback generation.
+- Real-time streaming, code editing, agent tracking, live previews and downloadable project files.
+
+
+### 🛰️ [GeoRoute AI](https://georoute-app.vercel.app)
 
 **Tech Stack:** Python, FastAPI, Docker, Airflow, SAM-Geo, Mask R-CNN, Microsoft Planetary Computer
 
@@ -105,7 +139,8 @@
 - Analyzes **pronunciation, filler words, pauses, repetitions, and speech rate**.
 - Performs **eye-contact and face-direction analysis** using computer vision.
 - Generates personalized **AI interview questions and feedback**.
-- Supports resume-based interview preparation and progress tracking.
+- Supports resume-based interview preparation (RAG) and progress tracking.
+- Offers **multilingual voice practice**, impromptu speaking and vocal practice modes.
 
 
 ## 🧪 Internship
