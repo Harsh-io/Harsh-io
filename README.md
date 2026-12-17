@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Harsh Patial - GenAI and ML Engineer in Progress" />
+<img width="100%" src="hero.svg" alt="Harsh Patial - GenAI and ML Engineer in Progress" />
 
-<img width="100%" src="assets/open-to-work.svg" alt="Open to work - GenAI and ML Engineer" />
+<img width="100%" src="open-to-work.svg" alt="Open to work - GenAI and ML Engineer" />
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+Multi-Agent+Systems;GENAI+%26+ML+Engineer+in+Progress;Final+Year+Student+at+VIT+Bhopal;CV+%7C+NLP+%7C+AI+AGENTS" alt="Typing SVG" />
 
@@ -16,7 +16,7 @@
   <a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-<img width="100%" src="assets/achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
+<img width="100%" src="achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
 
 </div>
 
