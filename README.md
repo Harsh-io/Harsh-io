@@ -90,22 +90,6 @@ me.intro()
 
 ---
 
-# 📊 GitHub Activity & Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Harsh-io&show_icons=true&theme=dark&hide_border=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-io&layout=compact&theme=dark&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=Harsh-io&theme=dark&hide_border=true" />
-
-</div>
-
----
-
 # 🧠 Tech Stack
 
 ## 🔹 AI, LLMs & Machine Learning
@@ -243,8 +227,36 @@ Contributed to event coordination, participant engagement, and operations.
 
 ---
 
+## 📊 GitHub and Coding Stats
+
 <div align="center">
 
-📫 Reach out at: [**harsh.work211@gmail.com**](mailto:harsh.work211@gmail.com) | 📄 View my [**Resume**](https://github.com/Harsh-io/My-Resume)
+<table>
+<tr>
+<td align="center"><a href="https://leetcode.com/u/HarshPatial/"><img width="100%" src="https://leetcard.jacoblin.cool/HarshPatial?theme=dark&ext=contest" alt="LeetCode stats" /></a></td>
+<td align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Harsh-io&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" /></td>
+</tr>
+<tr>
+<td align="center"><img width="100%" src="https://streak-stats.demolab.com/?user=Harsh-io&theme=github-dark-blue&hide_border=true" alt="GitHub streak" /></td>
+<td align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-io&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most used languages" /></td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm happy to connect about AI projects, collaboration, and early-career opportunities.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/harsh-patial-86b98a332/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LINKEDIN" /></a>
+<a href="https://leetcode.com/u/HarshPatial/"><img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=555555" alt="LEETCODE" /></a>
+<a href="mailto:harsh.work211@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="EMAIL" /></a>
+<a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=555555" alt="INSTAGRAM" /></a>
+
+<sub>Thanks for stopping by — always learning, building, and improving.</sub>
 
 </div>
