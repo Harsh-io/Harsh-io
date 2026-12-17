@@ -78,18 +78,6 @@ me.intro()
 
 ---
 
-## 🎯 Current Focus
-
-- 🤖 **Generative AI, LLMs & AI Agents**
-- 🧠 **RAG & Agentic RAG Systems**
-- 🔗 **LangChain & LangGraph**
-- ⚡ **Flask & FastAPI backend systems**
-- 🗄️ **Vector Databases, Embeddings & Retrieval**
-- 🛰️ **Computer Vision, Remote Sensing & Geospatial AI**
-- 📚 **Machine Learning & Data Science**
-
----
-
 # 🧠 Tech Stack
 
 ## 🔹 AI, LLMs & Machine Learning
@@ -145,18 +133,6 @@ me.intro()
 
 # 🚀 Featured Projects
 
-### 🤖 [PR Review Multi-Agent System](https://tinyurl.com/pr-review)
-
-**Tech Stack:** Python, LangGraph, RAG, Tree-sitter, ChromaDB, FastAPI, GitHub
-
-- Built an autonomous AI code-review system for GitHub Pull Requests.
-- Developed specialized agents for **security, performance, documentation, and code quality**.
-- Implemented **RAG-based codebase context retrieval** and Tree-sitter parsing.
-- Orchestrated multi-agent workflows using **LangGraph**.
-- Added GitHub Webhooks / Actions for automated structured PR feedback.
-
----
-
 ### 🛰️ [GeoRoute AI](https://tinyurl.com/georoute-ai)
 
 **Tech Stack:** Python, FastAPI, Docker, Airflow, SAM-Geo, Mask R-CNN, Microsoft Planetary Computer
@@ -191,26 +167,7 @@ me.intro()
 - Developed a **Disease Classification & Outbreak Analysis** model using historical disease and environmental data.
 - Built an end-to-end ML pipeline for **preprocessing, feature selection, model training, and prediction** using Decision Trees, Random Forests, and Neural Networks.
 - Evaluated models using **accuracy, precision, recall, and F1-score**, achieving **85%+ accuracy**.
-
----
-
-### 🏆 Achievements & Milestones
-
-I love challenging myself under pressure, whether it's optimizing a sorting algorithm or building a prototype in 24 hours.
-
-- ⚔️ **Competitive Programming:**
-  - **800+ DSA Problems Solved** across competitive programming platforms.
-  - Active competitor on **Codeforces** with a peak rating of **922**.
-
-- 🏅 **Hackathons & Competitions:**
-  - **National Semi-Finalist** at the *Economic Times GenAI Hackathon*, 2026.
-  - **Top 10 Teams** at *Summer of Codefest'25*, VIT Bhopal University.
-  - **Certificate of Honor** at the *Cognizant Technoverse Hackathon* (Team Black Diamonds).
-
-- 📜 **Certifications:**
-  - **AWS Certified AI Practitioner**.
-  - **Oracle Certified AI Foundations Associate**.
-  - **Oracle Certified Data Science Professional**.
+- 
 ---
 
 ## 🤝 Extracurricular Activities
