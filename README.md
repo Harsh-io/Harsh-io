@@ -9,7 +9,7 @@
 <p>
   <a href="mailto:harsh.work211@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
   <a href="https://www.linkedin.com/in/harsh-patial-86b98a332/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Harsh-io/My-Resume"><img src="https://img.shields.io/badge/RESUME-4CAF50?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1w2x9iTA3MsKJLAAWIqJaOQnd1CQLpqyM/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-4CAF50?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
   <a href="https://leetcode.com/u/HarshPatial/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="https://codeforces.com/profile/Harsh_Patial"><img src="https://img.shields.io/badge/CODEFORCES-445F9D?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
   <a href="https://x.com/HarshRajpu34981"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
