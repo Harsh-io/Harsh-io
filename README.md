@@ -4,6 +4,8 @@
 
 <img width="100%" src="open-to-work.svg" alt="Open to work - GenAI and ML Engineer" />
 
+<img width="100%" src="achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
+
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+Multi-Agent+Systems;GENAI+%26+ML+Engineer+in+Progress;Final+Year+Student+at+VIT+Bhopal;CV+%7C+NLP+%7C+AI+AGENTS" alt="Typing SVG" />
 
 <p>
@@ -15,8 +17,6 @@
   <a href="https://x.com/HarshRajpu34981"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-
-<img width="100%" src="achievements.svg" alt="3 hackathon honors, 800+ DSA problems, Codeforces peak 922, 3 AI certifications" />
 
 </div>
 
@@ -133,22 +133,6 @@
 <td align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-io&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most used languages" /></td>
 </tr>
 </table>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm happy to connect about AI projects, collaboration, and early-career opportunities.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/harsh-patial-86b98a332/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LINKEDIN" /></a>
-<a href="https://leetcode.com/u/HarshPatial/"><img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=555555" alt="LEETCODE" /></a>
-<a href="mailto:harsh.work211@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="EMAIL" /></a>
-<a href="https://www.instagram.com/_harshpatial/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=555555" alt="INSTAGRAM" /></a>
-
 <sub>Thanks for stopping by — always learning, building, and improving.</sub>
 
 </div>
